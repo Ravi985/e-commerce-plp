@@ -1,0 +1,18 @@
+.error-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  padding: var(--spacing-xl);
+}
+
+.error-message__container {
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.error-message__icon {
+  margin: 0 auto var(--spacing-md);
+  color: var(--color-danger);
+}
